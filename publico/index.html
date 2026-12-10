@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mueble Gestión</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div id="login">
+    <h1>Mueble Gestión</h1>
+    <input id="correo" placeholder="Correo" value="admin@mueble.com">
+    <input id="clave" type="password" placeholder="Contraseña" value="123456">
+    <button onclick="entrar()">Entrar</button>
+  </div>
+
+  <div id="app" hidden>
+    <header><b>Mueble Gestión</b><span id="quien"></span><button onclick="salir()">Salir</button></header>
+    <nav id="menu"></nav>
+    <main id="contenido"></main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
