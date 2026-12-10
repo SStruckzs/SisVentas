@@ -1,0 +1,15 @@
+/* Diseño sencillo: fondo blanco, una barra oscura y tablas simples */
+body { font-family: Arial, sans-serif; margin: 0; color: #222; }
+header { background: #3b2a5a; color: #fff; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; }
+nav { background: #eee; padding: 8px 20px; }
+nav button { margin-right: 6px; }
+main { padding: 20px; max-width: 900px; margin: auto; }
+button { background: #3b2a5a; color: #fff; border: 0; padding: 7px 14px; border-radius: 4px; cursor: pointer; }
+button:hover { background: #5b3f8c; }
+input, select { padding: 7px; margin: 3px 4px 3px 0; border: 1px solid #aaa; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { border: 1px solid #ccc; padding: 7px; text-align: left; }
+th { background: #ddd; }
+.form { background: #f6f6f6; padding: 12px; border: 1px solid #ddd; margin-bottom: 10px; }
+#login { max-width: 300px; margin: 15vh auto; text-align: center; }
+#login input { display: block; width: 100%; box-sizing: border-box; margin: 8px 0; }
