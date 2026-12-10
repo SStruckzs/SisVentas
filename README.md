@@ -1,4 +1,4 @@
-# Mueble Gestión (versión sencilla)
+# Mueble Gestión 
 Sistema web con Node.js + Express + MySQL.
 
 ## Cómo ejecutarlo
